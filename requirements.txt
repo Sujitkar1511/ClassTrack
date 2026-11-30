@@ -1,0 +1,25 @@
+# Web framework & Server
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-multipart
+
+# Database & ORM
+sqlalchemy
+alembic
+psycopg2-binary
+psycopg[binary]
+
+# Authentication & Security
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt
+
+# Environment & Config
+python-dotenv
+
+# Attendance Features (QR Code & Geolocation)
+qrcode[pil]
+geopy
+httpx
